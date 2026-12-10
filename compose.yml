@@ -17,7 +17,7 @@ services:
     restart: no
 
   firewall:
-    image: nginx:1.31.8-alpine@sha256:713fc2ebfd92e8217db451477182ee91944b123d2b1ee9fd5a8c6e91ca6c3a11
+    image: nginx:1.31.11-alpine@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e
     depends_on:
       certificate-generator:
         condition: service_completed_successfully
