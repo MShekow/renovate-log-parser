@@ -1,6 +1,6 @@
 services:
   certificate-generator:
-    image: alpine/openssl:3.5.9@sha256:6821afa2476e11be343f29275f2ca24291720ff0a7148bd131fd8e314ff26d9e
+    image: alpine/openssl:3.5.10@sha256:c8bfb794b7054fde06ebe78d0ae996fbaad09f9288e8ee503e35445b735a2f85
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
